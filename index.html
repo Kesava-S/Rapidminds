@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Audit - Findings & Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <article class="audit-report">
+    
+    <!-- Report Cover Header -->
+    <header class="report-header">
+      <h1 class="main-title">Website Audit</h1>
+      <h2 class="sub-title">Findings &amp; Recommendations</h2>
+    </header>
+
+    <div class="divider-gold"></div>
+
+    <!-- Metadata Block -->
+    <section class="metadata-section">
+      <div class="metadata-grid">
+        <div class="metadata-item">
+          <span class="meta-label">Prepared by:</span>
+          <span class="meta-value">Automaitee Digital</span>
+        </div>
+        <div class="metadata-item">
+          <span class="meta-label">Prepared for:</span>
+          <span class="meta-value">ivbot.io &bull; rapidminds.uk</span>
+        </div>
+        <div class="metadata-item">
+          <span class="meta-label">Contact:</span>
+          <span class="meta-value"><a href="mailto:kesav@automaitee.com">kesav@automaitee.com</a></span>
+        </div>
+        <div class="metadata-item">
+          <span class="meta-label">Date:</span>
+          <span class="meta-value">11 June 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-gold"></div>
+
+    <!-- Executive Summary -->
+    <section class="report-section">
+      <h2 class="section-banner">Executive Summary</h2>
+      <p>Automaitee Digital has completed a full audit of both ivbot.io and rapidminds.uk. The purpose of this report is to give you a clear, honest picture of where each website currently stands and what needs to be fixed before any marketing investment is made.</p>
+      <p>The good news is that both sites have strong foundations in terms of content and positioning. The issues we found are all fixable. Addressing them now means every pound spent on marketing will go further, every visitor will have a better experience, and every lead will be properly tracked.</p>
+      <p>We have broken the findings into clear sections and provided a simple action plan at the end.</p>
+      <p>Establishing these foundations before proceeding with marketing campaigns, management automation, CRM integration, reporting dashboards, and AI workflow implementation will ensure accurate data collection, better user experience, stronger conversion performance, and a smoother automation rollout.</p>
+    </section>
+
+    <!-- Site 1 - ivbot.io -->
+    <section class="report-section">
+      <h2 class="section-banner">Site 1: ivbot.io</h2>
+      
+      <div class="audit-block">
+        <h3>What we found</h3>
+        <p>When we loaded ivbot.io, the page returned almost no visible content. The site is built in a way that relies entirely on JavaScript to display anything. This is a significant problem because Google cannot read or index the site, meaning it effectively does not exist in search results. Additionally, analytics tools cannot track visitors or conversions properly, and any visitor on a slow connection or with JavaScript issues will see a blank page.</p>
+        <p><strong>This is the most urgent issue across both sites and needs to be resolved before anything else.</strong></p>
+      </div>
+
+      <div class="divider-gold-thin"></div>
+
+      <h2 class="section-subheading">Key Findings &amp; Technical Gaps</h2>
+
+      <!-- Website Performance -->
+      <div class="audit-item">
+        <h3>JavaScript Optimisation</h3>
+        <p>The website contains opportunities to reduce unused JavaScript and improve code loading efficiency. Optimising script delivery will improve page speed and overall user experience.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Image Optimisation</h3>
+        <p>Several images can be delivered more efficiently through responsive sizing and further compression. This will reduce loading times and improve Core Web Vitals.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Render Blocking Resources</h3>
+        <p>Certain CSS resources are delaying the initial page render. Optimising critical styles will help the website load visible content faster.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Layout Stability</h3>
+        <p>Minor layout shifts were detected during page loading. Stabilising dynamic content will create a smoother browsing experience and improve CLS scores.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Hero Section Performance</h3>
+        <p>The hero section currently contributes to delayed rendering of key content. Optimising this area will have a significant impact on perceived page speed and conversions.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Modern Browser Optimisation</h3>
+        <p>The website includes browser compatibility code that may no longer be required for most users. Reducing unnecessary polyfills can improve performance.</p>
+      </div>
+    </section>
+
+    <!-- Accessibility & User Experience -->
+    <section class="report-section">
+      <h2 class="section-subheading">Accessibility &amp; User Experience</h2>
+
+      <div class="audit-item">
+        <h3>Button Accessibility</h3>
+        <p>Some interactive elements require additional accessibility labels to ensure compatibility with screen readers and accessibility standards.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Colour Contrast</h3>
+        <p>Certain text and background combinations could be improved to enhance readability and accessibility compliance.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Heading Structure</h3>
+        <p>The page hierarchy can be strengthened through more consistent heading structure, improving both accessibility and search engine understanding.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Navigation &amp; User Journey</h3>
+        <p>The overall user journey can be streamlined further to reduce friction between website visit and enquiry submission.</p>
+      </div>
+    </section>
+
+    <!-- Security & Website Protection -->
+    <section class="report-section">
+      <h2 class="section-subheading">Security &amp; Website Protection</h2>
+
+      <div class="audit-item">
+        <h3>Content Security Policy</h3>
+        <p>A Content Security Policy is not currently configured. Implementing one will significantly reduce exposure to cross-site scripting vulnerabilities.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Trusted Types Protection</h3>
+        <p>Additional browser-level protection against DOM-based attacks can be implemented through Trusted Types configuration.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>HTTPS Security Hardening</h3>
+        <p>The site's HSTS configuration can be strengthened to improve protection against protocol downgrade attacks.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Browser Isolation Policies</h3>
+        <p>Additional browser security headers are recommended to improve isolation and reduce potential attack vectors.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Clickjacking Protection</h3>
+        <p>The website currently lacks explicit protections against iframe-based clickjacking attacks and should implement frame restrictions.</p>
+      </div>
+    </section>
+
+    <!-- Analytics & Tracking Readiness -->
+    <section class="report-section">
+      <h2 class="section-subheading">Analytics &amp; Tracking Readiness</h2>
+
+      <div class="audit-item">
+        <h3>Analytics Infrastructure</h3>
+        <p>A full verification of analytics and tracking implementation should be completed before marketing activities begin to ensure accurate reporting.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Conversion Tracking</h3>
+        <p>Key conversion actions such as enquiries, bookings, calls, and form submissions should be tracked consistently across the website.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Attribution Tracking</h3>
+        <p>Campaign attribution and source tracking should be configured to accurately identify where leads originate and which channels generate results.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>User Behaviour Analysis</h3>
+        <p>Heatmaps, session recordings, and behavioural analytics can provide valuable insights into user engagement and conversion opportunities.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>CRM &amp; Dashboard Readiness</h3>
+        <p>Website tracking should be structured to support future CRM integrations, automation workflows, and management reporting dashboards.</p>
+      </div>
+    </section>
+
+    <!-- Marketing Readiness -->
+    <section class="report-section">
+      <h2 class="section-subheading">Marketing Readiness</h2>
+
+      <div class="audit-item">
+        <h3>Conversion Optimisation</h3>
+        <p>Several opportunities exist to strengthen calls-to-action, enquiry pathways, and lead capture mechanisms across the website.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Landing Page Strategy</h3>
+        <p>Dedicated landing pages for individual services and campaigns would improve advertising performance and lead quality.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Lead Capture Assets</h3>
+        <p>Additional downloadable resources and lead magnets can be introduced to support lead generation activities.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Customer Journey Mapping</h3>
+        <p>The enquiry and conversion process can be refined to better support automated follow-up and sales processes.</p>
+      </div>
+    </section>
+
+    <!-- Brand Credibility -->
+    <section class="report-section">
+      <h2 class="section-subheading">Brand Credibility &amp; Trust Signals</h2>
+
+      <div class="audit-item">
+        <h3>Founder Visibility</h3>
+        <p>Introducing founder and leadership information can strengthen trust and create a stronger personal connection with potential clients.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Social Proof</h3>
+        <p>Additional testimonials, client success stories, and case studies would help demonstrate credibility and proven results.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Portfolio &amp; Results</h3>
+        <p>Showcasing measurable outcomes and completed projects can improve trust and support future marketing campaigns.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Social Media Integration</h3>
+        <p>The website should maintain consistent and visible links to active business social profiles to strengthen brand credibility.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Trust &amp; Compliance Information</h3>
+        <p>Expanding visibility of privacy, security, compliance, and company information can further increase visitor confidence.</p>
+      </div>
+    </section>
+
+    <!-- Future Automation -->
+    <section class="report-section">
+      <h2 class="section-subheading">Future Automation &amp; Management Dashboard Readiness</h2>
+
+      <div class="audit-item">
+        <h3>Data Collection Foundation</h3>
+        <p>A stronger tracking foundation is required before implementing advanced automation and reporting systems.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>CRM Integration Preparation</h3>
+        <p>Website forms, lead sources, and user actions should be structured to support future CRM integration.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Automation Workflow Readiness</h3>
+        <p>Improved data quality and event tracking will enable more reliable automation across sales, marketing, and operational workflows.</p>
+      </div>
+
+      <div class="audit-item">
+        <h3>Management Reporting Infrastructure</h3>
+        <p>The website should be prepared to capture the information required for future management dashboards and performance reporting.</p>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Conclusion -->
+    <section class="conclusion-section">
+      <h2>Conclusion</h2>
+      <p>The website provides a strong starting point, however several foundational improvements should be completed before significant investment is made into marketing campaigns, automation systems, and management dashboard development.</p>
+      <p>Addressing these areas first will create a more secure, measurable, scalable, and conversion-focused platform that can fully support future growth initiatives, marketing activity, and business automation.</p>
+    </section>
+  </article>
+</body>
+</html>
